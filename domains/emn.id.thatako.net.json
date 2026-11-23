@@ -1,0 +1,21 @@
+{
+  "domain": "emn.id.thatako.net",
+  "host": [
+    "other"
+  ],
+  "owner": [
+    {
+      "github": "Marieauff21",
+      "github-id": 352632396,
+      "email": "marieyvetteauffret@gmail.com"
+    }
+  ],
+  "records": {
+    "A": [
+      {
+        "name": "@",
+        "value": "82.153.118.238"
+      }
+    ]
+  }
+}
