@@ -1,0 +1,21 @@
+{
+  "domain": "electricxmaxxxxxxxxxxx.id.thatako.net",
+  "host": [
+    "other"
+  ],
+  "owner": [
+    {
+      "github": "schoolcdn",
+      "github-id": 347130933,
+      "email": "fourgames2222@proton.me"
+    }
+  ],
+  "records": {
+    "CNAME": [
+      {
+        "name": "@",
+        "value": "zakaon.top"
+      }
+    ]
+  }
+}
