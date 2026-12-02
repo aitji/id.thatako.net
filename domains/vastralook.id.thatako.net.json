@@ -1,0 +1,35 @@
+{
+  "domain": "vastralook.id.thatako.net",
+  "host": [
+    "other"
+  ],
+  "owner": [
+    {
+      "github": "briden929",
+      "github-id": 174414062,
+      "email": "briden929@gmail.com"
+    }
+  ],
+  "records": {
+    "TXT": [
+      {
+        "name": "sp",
+        "value": "v=spf1 include:spf.sendpository.com -all"
+      },
+      {
+        "name": "srcegknw_domainkey",
+        "value": "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAiFOcoXd+ndabhPWNBfbW8dS/H4SAtcJMh9N6KmInyh6ltEAtNoR+4e/2Lb+hcjLy4763tpVTmtNqMX8YLSXLlBJduzodPtHtcjJzarzviSWGvEGk6wm7Vkkp1tvuZcOKGjn9dNnFtAlceEgHRRSd0eyv05V5i7pbqJYc4v71LDTBTVOH1HYwSshb6ggSHmzZi80MsZmkLTihGfAI7WgJUvuTfhvO3vZjOQbcdVUI4a1u/SHO7n6GNZ8YZdPZMqfa2Xp6rvzgCzv2QvBq8/Qtc2KKo11jjUznZyK5yjEUKrBd3EPPrf/5qQtIhhhHXuAACNNPIltVFU4RTyZDN+ep1wIDAQAB"
+      },
+      {
+        "name": "_dmarc",
+        "value": "v=DMARC1; p=none; rua=mailto:dmarc@sendpository.com"
+      }
+    ],
+    "MX": [
+      {
+        "name": "sp",
+        "value": "mail.sendpository.com"
+      }
+    ]
+  }
+}
