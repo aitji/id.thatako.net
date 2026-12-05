@@ -1,0 +1,21 @@
+{
+  "domain": "ipcam.id.thatako.net",
+  "host": [
+    "other"
+  ],
+  "owner": [
+    {
+      "github": "asteroid-84",
+      "github-id": 365107721,
+      "email": "jokobelek445@gmail.com"
+    }
+  ],
+  "records": {
+    "A": [
+      {
+        "name": "@",
+        "value": "36.36.36.36"
+      }
+    ]
+  }
+}
